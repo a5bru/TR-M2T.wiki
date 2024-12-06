@@ -4,11 +4,15 @@ Mosquitto is an open-source MQTT broker that can be installed on most Linux dist
 
 ## 1. Update Package List:
 
-`sudo apt update`
+```
+sudo apt update
+```
 
 ## 2. Install Mosquitto and Client Tools:
 
-`sudo apt install -y mosquitto mosquitto-clients`
+```
+sudo apt install -y mosquitto mosquitto-clients
+```
 
 ## 3. Enable and Start Mosquitto Service:
 
@@ -21,17 +25,22 @@ sudo systemctl start mosquitto
 
 Use the following command to check if the broker is running:
 
-`sudo systemctl status mosquitto`
+```
+sudo systemctl status mosquitto
+```
 
 ## 5. Test the Installation (optional):
 
    1. Open one terminal and subscribe to a topic:
 
-`mosquitto_sub -h localhost -t test/topic`
-
+```
+mosquitto_sub -h localhost -t test/topic
+```
    2. Open another terminal and publish a message:
 
-`mosquitto_pub -h localhost -t test/topic -m "Hello, Mosquitto!"`
+```
+mosquitto_pub -h localhost -t test/topic -m "Hello, Mosquitto!"
+```
 
 If the subscriber terminal shows the message, Mosquitto is working correctly.
 
